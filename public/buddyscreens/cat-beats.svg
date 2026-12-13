@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280">
+  <rect width="240" height="280" fill="#000000"/>
+  <!-- Soundwave EQ bars -->
+  <g opacity="0.88">
+    <rect x="34" y="216" width="8" height="26" rx="4" fill="#38BDF8"/>
+    <rect x="48" y="200" width="8" height="42" rx="4" fill="#818CF8"/>
+    <rect x="62" y="210" width="8" height="32" rx="4" fill="#EC4899"/>
+    <rect x="170" y="210" width="8" height="32" rx="4" fill="#EC4899"/>
+    <rect x="184" y="198" width="8" height="44" rx="4" fill="#818CF8"/>
+    <rect x="198" y="216" width="8" height="26" rx="4" fill="#38BDF8"/>
+  </g>
+  <!-- DJ Headphones arc -->
+  <path d="M70 156 A50 50 0 0 1 170 156" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <!-- Cat ears -->
+  <polygon points="82,130 92,102 108,122" fill="#18181B" stroke="#EC4899" stroke-width="2.5"/>
+  <polygon points="158,130 148,102 132,122" fill="#18181B" stroke="#EC4899" stroke-width="2.5"/>
+  <!-- Cat head -->
+  <ellipse cx="120" cy="158" rx="42" ry="36" fill="#18181B" stroke="#38BDF8" stroke-width="2.5"/>
+  <!-- Headphone ear cups -->
+  <rect x="62" y="142" width="16" height="34" rx="8" fill="#EC4899"/>
+  <rect x="162" y="142" width="16" height="34" rx="8" fill="#EC4899"/>
+  <!-- Glowing visor eyes -->
+  <path d="M95 154 Q103 146 111 154" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M129 154 Q137 146 145 154" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M114 166 Q120 172 126 166" fill="none" stroke="#EC4899" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280">
+  <rect width="240" height="280" fill="#000000"/>
+  <!-- Y2K sparkles & lightning accents below top clock safe zone -->
+  <path d="M54 128 L57 136 L65 139 L57 142 L54 150 L51 142 L43 139 L51 136 Z" fill="#EC4899"/>
+  <path d="M186 142 L188 148 L194 150 L188 152 L186 158 L184 152 L178 150 L184 148 Z" fill="#38BDF8"/>
+  <path d="M182 104 L172 120 L180 120 L174 134 L190 116 L181 116 Z" fill="#FDE047"/>
+  <circle cx="48" cy="212" r="3" fill="#EC4899" opacity="0.8"/>
+  <circle cx="192" cy="218" r="2.5" fill="#F472B6" opacity="0.8"/>
+  <!-- Cute halo -->
+  <ellipse cx="120" cy="108" rx="22" ry="6" fill="none" stroke="#F9A8D4" stroke-width="3"/>
+  <!-- Hot Pink Ghost body -->
+  <path d="M72 172 C72 134, 93 118, 120 118 C147 118, 168 134, 168 172 L168 232 C168 238, 158 240, 152 232 L144 222 L134 234 C129 240, 123 240, 118 234 L110 224 L100 234 C95 240, 89 240, 84 234 L72 224 Z" fill="#EC4899"/>
+  <path d="M84 156 C84 136, 98 126, 120 126 C132 126, 142 130, 148 136" fill="none" stroke="#F9A8D4" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+  <!-- Eyes & blush -->
+  <ellipse cx="102" cy="164" rx="7" ry="10" fill="#09090B"/>
+  <ellipse cx="138" cy="164" rx="7" ry="10" fill="#09090B"/>
+  <circle cx="104" cy="160" r="2.4" fill="#FFFFFF"/>
+  <circle cx="140" cy="160" r="2.4" fill="#FFFFFF"/>
+  <ellipse cx="89" cy="176" rx="6" ry="3.5" fill="#F9A8D4" opacity="0.7"/>
+  <ellipse cx="151" cy="176" rx="6" ry="3.5" fill="#F9A8D4" opacity="0.7"/>
+  <path d="M113 177 Q120 184 127 177" fill="none" stroke="#09090B" stroke-width="3" stroke-linecap="round"/>
+</svg>
