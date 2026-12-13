@@ -1,153 +1,25 @@
 @import "tailwindcss";
 
 :root {
-  --background: #09090B;
-  --surface: #141418;
-  --border-subtle: #26262E;
-  --foreground: #F8FAFC;
+  --background: #ffffff;
+  --surface-soft: #f5f5f7;
+  --foreground: #1d1d1f;
+  --muted: #6e6e73;
+  --accent: #0071e3;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-source-code), ui-monospace, monospace;
 }
 
-html,
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background-color: #09090B;
-  color: #F8FAFC;
-}
-
-/* Subtle dark-room grid backdrop outside the 240x280 Buddy OLED frame */
-.bg-cyber-grid {
-  background-image:
-    radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.08), transparent 48%),
-    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-  background-size: 100% 100%, 36px 36px, 36px 36px;
-}
-
-/* Lightweight GPU-friendly OLED theme motion loops (no heavy blur filters) */
-@keyframes db-pixel-rain {
-  0% {
-    background-position: 0 0, 12px -40px;
-  }
-  100% {
-    background-position: 0 280px, 12px 240px;
-  }
-}
-
-@keyframes db-neon-scan {
-  0% {
-    transform: translateY(-100%);
-  }
-  100% {
-    transform: translateY(280px);
-  }
-}
-
-@keyframes db-star-drift {
-  0% {
-    transform: translate3d(0, 0, 0) scale(1);
-    opacity: 0.72;
-  }
-  50% {
-    transform: translate3d(0, -4px, 0) scale(1.03);
-    opacity: 0.96;
-  }
-  100% {
-    transform: translate3d(0, 0, 0) scale(1);
-    opacity: 0.72;
-  }
-}
-
-@keyframes db-heartbeat-pulse {
-  0%,
-  100% {
-    transform: scale(1);
-  }
-  18% {
-    transform: scale(1.18);
-  }
-  32% {
-    transform: scale(0.96);
-  }
-  48% {
-    transform: scale(1.12);
-  }
-}
-
-@keyframes db-ticker-scroll {
-  0% {
-    transform: translateX(10%);
-  }
-  100% {
-    transform: translateX(-100%);
-  }
-}
-
-.anim-pixel-rain {
-  background-image:
-    repeating-linear-gradient(
-      90deg,
-      transparent 0 18px,
-      rgba(56, 189, 248, 0.14) 18px 19px,
-      transparent 19px 38px
-    ),
-    repeating-linear-gradient(
-      180deg,
-      transparent 0 22px,
-      rgba(236, 72, 153, 0.14) 22px 30px,
-      transparent 30px 56px
-    );
-  background-size: 100% 280px, 100% 280px;
-  animation: db-pixel-rain 2.4s linear infinite;
-}
-
-.anim-neon-scan {
-  animation: db-neon-scan 3.4s linear infinite;
-}
-
-.anim-star-drift {
-  animation: db-star-drift 5.5s ease-in-out infinite;
-}
-
-.anim-heartbeat {
-  animation: db-heartbeat-pulse 1.25s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-}
-
-.anim-ticker {
-  animation: db-ticker-scroll 11s linear infinite;
-}
-
-/* Custom sleek range inputs for dark Bento UI */
-input[type="range"].db-range {
-  -webkit-appearance: none;
-  appearance: none;
-  height: 6px;
-  border-radius: 9999px;
-  background: #26262E;
-  outline: none;
-}
-
-input[type="range"].db-range::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 20px;
-  height: 20px;
-  border-radius: 9999px;
-  background: #F8FAFC;
-  border: 2px solid #09090B;
-  cursor: pointer;
-}
-
-input[type="range"].db-range::-moz-range-thumb {
-  width: 20px;
-  height: 20px;
-  border-radius: 9999px;
-  background: #F8FAFC;
-  border: 2px solid #09090B;
-  cursor: pointer;
+  background-color: var(--background);
+  color: var(--foreground);
 }

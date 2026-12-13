@@ -1,26 +1,28 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Plus_Jakarta_Sans, Source_Code_Pro } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const plusJakarta = Plus_Jakarta_Sans({
+  variable: "--font-plus-jakarta",
+  subsets: ["latin", "vietnamese"],
+  weight: ["400", "500", "600", "700"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const sourceCode = Source_Code_Pro({
+  variable: "--font-source-code",
   subsets: ["latin"],
+  weight: ["500"],
 });
 
 export const metadata: Metadata = {
-  title: "DeskBuddy // Live Digital Twin & Aura Studio",
+  title: "Desk Buddy — Bạn đồng hành trên góc bàn",
   description:
-    "Zero-friction smart desk companion cockpit with 240x280 True OLED Digital Twin, 60 FPS Living Face, Aura Theme Gallery & Photo Watch Studio.",
+    "Desk Buddy thế hệ đầu tiên: thân máy ngang bo góc R = 15 mm, mặt kính đen khói liền mạch, thanh cảm ứng đỉnh 48–52 mm và 6 sắc màu độc bản.",
 };
 
 export const viewport: Viewport = {
-  themeColor: "#09090B",
-  colorScheme: "dark",
+  themeColor: "#ffffff",
+  colorScheme: "light",
   width: "device-width",
   initialScale: 1,
 };
@@ -32,10 +34,10 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} dark h-full antialiased`}
+      lang="vi"
+      className={`${plusJakarta.variable} ${sourceCode.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-[#09090B] text-zinc-100 font-sans selection:bg-sky-400/30 selection:text-white overflow-x-hidden">
+      <body className="min-h-full bg-white text-[#1D1D1F] font-sans selection:bg-[#E0F2FE] selection:text-[#1D1D1F] overflow-x-hidden">
         {children}
       </body>
     </html>
